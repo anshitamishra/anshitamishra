@@ -1,85 +1,99 @@
-# Anshita Mishra
+<h1 align="center">Anshita Mishra</h1>
 
-Cloud & DevOps Engineer with hands-on experience in Kubernetes, Docker, Jenkins, CI/CD automation, and full-stack application deployment.
+<p align="center">
+Cloud & DevOps Engineer focused on Kubernetes, CI/CD, Docker, cloud infrastructure, and scalable deployments.
+</p>
 
-I enjoy building scalable systems, automating deployment workflows, and working on projects that combine software development with cloud infrastructure.
+<p align="center">
+  <a href="https://linkedin.com/in/anshita-mishra-0b798a2a4/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  
+  <a href="mailto:anshitamishra.s1414@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
-Currently pursuing B.Tech in Computer Science & Engineering (Cloud Computing) at SRM Institute of Science and Technology, Delhi NCR (2022–2026).
+  <img src="https://komarev.com/ghpvc/?username=anshitamishra&style=for-the-badge"/>
+</p>
 
 ---
 
-## What I’m Currently Working On
+## About Me
 
-- CI/CD-enabled Kubernetes deployment pipelines
-- Dockerized frontend and backend applications
-- Monitoring and observability using Prometheus and Grafana
-- Cloud infrastructure workflows on AWS and Azure
-- Deployment automation and container orchestration
+- B.Tech CSE (Cloud Computing) — SRM Institute of Science and Technology (2022–2026)
+- DevOps Intern at Digital India Bhashini Division
+- Experience with Kubernetes, Docker, Jenkins, Helm, Prometheus & Grafana
+- Interested in cloud infrastructure, deployment automation, and scalable backend systems
 
 ---
 
-## Technical Skills
+## Tech Stack
 
 ### Cloud & DevOps
-AWS, Microsoft Azure, Docker, Kubernetes, Jenkins, Helm, Prometheus, Grafana, Git, GitHub
 
-### Programming
-Java, Python, JavaScript, SQL, C, C++
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,git,github,linux"/>
+</p>
 
-### Full Stack Development
-React.js, Node.js, Express.js, MongoDB, MySQL, PostgreSQL
+### Programming & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,nodejs,react,mongodb,mysql,postgresql"/>
+</p>
 
 ---
 
 ## Featured Projects
 
-### CI/CD Enabled Kubernetes Deployment Pipeline
-Built automated deployment workflows for frontend and backend applications using Jenkins, Docker, and Kubernetes.
+### Kubernetes Deployment Pipeline
+CI/CD-enabled deployment workflow using Jenkins, Docker, Kubernetes, Prometheus, and Grafana.
 
-Key work:
-- Separate Jenkins pipelines for frontend and backend deployment
-- Dockerized React and Node.js applications
-- Kubernetes Deployments, Services, and Ingress configuration
-- readinessProbe and livenessProbe integration
-- Prometheus and Grafana monitoring setup using Helm charts
+### AI Resume Screening Engine
+NLP-powered resume analysis platform using Python, TensorFlow, MongoDB, and PostgreSQL.
 
----
+### Mental Health Platform
+Full-stack mental health support platform with frontend and backend deployment workflows.
 
-### AI-Powered Resume Screening Engine
-Developed an NLP-based resume analysis system using Python, TensorFlow, MongoDB, and PostgreSQL.
-
-Key work:
-- Automated resume parsing and filtering
-- Reduced manual screening effort
-- Scalable backend evaluation workflow
+### WanderLust
+Full-stack travel platform built using Node.js, Express.js, MongoDB, and Bootstrap.
 
 ---
 
-### WanderLust – Full Stack Travel Platform
-Built and deployed a full-stack travel platform using Node.js, Express.js, MongoDB, and Bootstrap.
+## GitHub Stats
 
-Key work:
-- Authentication and authorization
-- REST API integration
-- Cloudinary media optimization
-- Responsive frontend deployment
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anshitamishra&show_icons=true&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=anshitamishra&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshitamishra&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-## Currently Learning
+## Contribution Graph
 
-- Advanced Kubernetes workflows
-- Infrastructure monitoring and observability
-- Helm-based deployments
-- Cloud-native architecture
-- DevOps best practices
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anshitamishra&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+## Currently Working On
+
+- Kubernetes deployment workflows
+- Monitoring & observability using Prometheus and Grafana
+- CI/CD automation using Jenkins
+- Cloud-native application deployment
+- Infrastructure automation
 
 ---
 
 ## Connect
 
-Email: anshitamishra.s1414@gmail.com
-
-LinkedIn: https://linkedin.com/in/anshita-mishra-0b798a2a4/
-
-GitHub: https://github.com/anshitamishra
+- LinkedIn: https://linkedin.com/in/anshita-mishra-0b798a2a4/
+- Email: anshitamishra.s1414@gmail.com
